@@ -1,0 +1,6 @@
+[project]
+name = "keylevel-pattern-pro"
+version = "1.1.0"
+description = "NSE stock pattern scanner (15m to 1W): chart patterns, Yellow / Red zone reversals and 34 EMA band alignment, with Pattern Lab"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.32.5,<3"]
